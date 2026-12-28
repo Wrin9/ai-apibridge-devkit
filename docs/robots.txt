@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wrin9.github.io/ai-apibridge-devkit/sitemap.xml

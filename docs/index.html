@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI API Bridge Developer Kit — One API, 42 listed models, clear route pricing</title>
+    <meta
+      name="description"
+      content="Explore AI API Bridge's public model-price snapshot, quickstart, and OpenAI-compatible smoke test. One API key for a multi-model catalog with a public route-price market."
+    />
+    <meta name="theme-color" content="#070b16" />
+    <link rel="canonical" href="https://wrin9.github.io/ai-apibridge-devkit/" />
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AI API Bridge Developer Kit" />
+    <meta property="og:title" content="One API. 42 models. Clearer route economics." />
+    <meta
+      property="og:description"
+      content="A single OpenAI-compatible endpoint, a public model-price market, and a smoke test for developers and coding agents."
+    />
+    <meta property="og:url" content="https://wrin9.github.io/ai-apibridge-devkit/" />
+    <meta property="og:image" content="https://wrin9.github.io/ai-apibridge-devkit/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI API Bridge Developer Kit" />
+    <meta
+      name="twitter:description"
+      content="42 listed models, one OpenAI-compatible endpoint, and a public route-price market."
+    />
+    <meta name="twitter:image" content="https://wrin9.github.io/ai-apibridge-devkit/og.png" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="AI API Bridge Developer Kit home">
+          <img src="./logo.png" alt="" width="36" height="36" />
+          <span>
+            <strong>AI API Bridge</strong>
+            <small>Developer Kit</small>
+          </span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="#features">Capabilities</a>
+          <a href="#prices">Price explorer</a>
+          <a href="#quickstart">Quickstart</a>
+          <a href="./prices.json" download>JSON</a>
+          <a
+            class="nav-cta"
+            href="https://ai-apibridge.org/?utm_source=devkit&utm_medium=github_pages&utm_campaign=launch"
+            target="_blank"
+            rel="noopener"
+            >Official site <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </header>
+
+      <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="pulse" aria-hidden="true"></span>
+              <span>Independent developer kit</span>
+              <span class="dot-sep" aria-hidden="true">/</span>
+              <span>Catalog snapshot <time id="snapshotDate">2026-12-28</time></span>
+            </div>
+            <h1 id="hero-title">
+              One endpoint.<br />
+              <span class="accent-text"><span id="heroModelCount">42</span> models.</span><br />
+              Clearer route economics.
+            </h1>
+            <p class="lede">
+              AI API Bridge gives developers and coding agents one API key for a multi-model
+              catalog, plus a public model market for comparing route prices, success rates,
+              cache rates, and latency.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="button button-primary"
+                href="https://ai-apibridge.org/?utm_source=devkit&utm_medium=github_pages&utm_campaign=launch"
+                target="_blank"
+                rel="noopener"
+              >
+                Get an API key
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="button button-secondary" href="#prices">
+                Explore the price snapshot
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+            <p class="fine-print">
+              Independent third-party gateway. Not affiliated with or endorsed by model
+              providers. Confirm current pricing, availability, and policies on the official site.
+            </p>
+          </div>
+
+          <div class="terminal-card" aria-label="Quickstart example">
+            <div class="terminal-head">
+              <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <span>quickstart.sh</span>
+              <button class="copy-button" id="copySnippet" type="button">Copy</button>
+            </div>
+            <pre id="snippet"><code><span class="code-dim"># One key. One compatible base URL.</span>
+export BASE_URL=https://api.ai-apibridge.org/v1
+export AI_API_BRIDGE_API_KEY=YOUR_API_KEY
+
+curl "$BASE_URL/chat/completions" \
+  -H "Authorization: Bearer $AI_API_BRIDGE_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "deepseek-v4.1-flash",
+    "messages": [
+      {"role": "user", "content": "Hello"}
+    ]
+  }'</code></pre>
+            <div class="terminal-foot">
+              <span><i class="status-light"></i> OpenAI-compatible chat format</span>
+              <a
+                href="https://github.com/Wrin9/ai-apibridge-devkit"
+                target="_blank"
+                rel="noopener"
+                >View the developer kit ↗</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <section class="statbar" aria-label="Catalog snapshot statistics">
+          <div class="stat">
+            <strong data-stat="models">42</strong>
+            <span>listed models</span>
+          </div>
+          <div class="stat">
+            <strong data-stat="vendors">9</strong>
+            <span>model vendors</span>
+          </div>
+          <div class="stat">
+            <strong data-stat="route_groups">14</strong>
+            <span>route groups</span>
+          </div>
+          <div class="stat">
+            <strong data-stat="endpoint_formats">6</strong>
+            <span>endpoint formats</span>
+          </div>
+          <div class="stat-source">
+            <span>Public catalog</span>
+            <a
+              href="https://ai-apibridge.org/pricing?utm_source=devkit&utm_medium=github_pages&utm_campaign=price_explorer"
+              target="_blank"
+              rel="noopener"
+              >Open live model market ↗</a
+            >
+          </div>
+        </section>
+
+        <section class="section" id="features" aria-labelledby="features-title">
+          <div class="section-heading">
+            <p class="kicker">Why this gateway</p>
+            <h2 id="features-title">Fewer integrations.<br />More visibility into the route.</h2>
+            <p>
+              The public catalog exposes the pieces that usually require opening three
+              dashboards: model availability, route-tier pricing, endpoint formats, and
+              performance signals.
+            </p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-index">01</span>
+              <h3>One compatible surface</h3>
+              <p>
+                Point the OpenAI SDK, curl, or an OpenAI-compatible client at one base URL and
+                authenticate with your AI API Bridge key.
+              </p>
+              <code>https://api.ai-apibridge.org/v1</code>
+            </article>
+            <article class="feature-card">
+              <span class="feature-index">02</span>
+              <h3>A public model market</h3>
+              <p>
+                Compare listed routes on price, success rate, cache hit rate, and latency
+                before choosing where a workload should run.
+              </p>
+              <span class="feature-tag">Price + health signals</span>
+            </article>
+            <article class="feature-card">
+              <span class="feature-index">03</span>
+              <h3>Built for agent workflows</h3>
+              <p>
+                Official setup guides cover Codex, Claude Code, OpenCode, and other compatible
+                coding agents. Keep one key across your local stack.
+              </p>
+              <span class="feature-tag">Coding-agent ready</span>
+            </article>
+            <article class="feature-card">
+              <span class="feature-index">04</span>
+              <h3>Protocol coverage in the open</h3>
+              <p>
+                The public catalog lists OpenAI Chat Completions, Responses, Anthropic Messages,
+                and Gemini generateContent-style endpoint formats across supported models.
+              </p>
+              <span class="feature-tag">6 endpoint formats listed</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section-prices" id="prices" aria-labelledby="prices-title">
+          <div class="section-heading compact">
+            <p class="kicker">Public price explorer</p>
+            <h2 id="prices-title">A model catalog you can actually inspect.</h2>
+            <p>
+              This snapshot comes from AI API Bridge's public pricing endpoint. Search by model,
+              vendor, or capability; open any row on the official market for live details.
+            </p>
+          </div>
+
+          <div class="explorer">
+            <div class="explorer-head">
+              <div>
+                <div class="explorer-title-row">
+                  <h3>Base rates by model</h3>
+                  <span class="snapshot-pill">Snapshot <span id="snapshotStamp">2026-12-28</span></span>
+                </div>
+                <p class="explorer-note">
+                  USD per 1M tokens before group multipliers, cache, media, and context-length
+                  adjustments. See the live market for the rate attached to a specific route.
+                </p>
+              </div>
+              <label class="search-box">
+                <span class="sr-only">Filter models</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m20 20-4-4"></path>
+                </svg>
+                <input
+                  id="modelSearch"
+                  type="search"
+                  placeholder="Filter 42 models…"
+                  autocomplete="off"
+                />
+              </label>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Model</th>
+                    <th scope="col">Vendor</th>
+                    <th scope="col" class="num">Base input</th>
+                    <th scope="col" class="num">Base output</th>
+                    <th scope="col" class="routes">Routes</th>
+                  </tr>
+                </thead>
+                <tbody id="priceRows">
+                  <tr>
+                    <td colspan="5" class="loading-cell">Loading the public price snapshot…</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="explorer-foot">
+              <span id="resultCount">Showing 42 listed models</span>
+              <a
+                href="https://ai-apibridge.org/pricing?utm_source=devkit&utm_medium=github_pages&utm_campaign=price_explorer"
+                target="_blank"
+                rel="noopener"
+                >Inspect every route on the official model market ↗</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <section class="section quickstart" id="quickstart" aria-labelledby="quickstart-title">
+          <div class="section-heading compact">
+            <p class="kicker">From zero to first request</p>
+            <h2 id="quickstart-title">Three steps. No SDK required.</h2>
+            <p>
+              The included smoke test uses only the Python standard library. It checks both a
+              regular JSON completion and an SSE stream, without printing your key.
+            </p>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <span class="step-number">01</span>
+              <h3>Create an account</h3>
+              <p>
+                Register on AI API Bridge, verify your email, and create an API key in the
+                console. Check the live model market before selecting a default model.
+              </p>
+              <a
+                class="text-link"
+                href="https://ai-apibridge.org/?utm_source=devkit&utm_medium=github_pages&utm_campaign=register"
+                target="_blank"
+                rel="noopener"
+                >Open the console ↗</a
+              >
+            </article>
+            <article class="step">
+              <span class="step-number">02</span>
+              <h3>Run the smoke test</h3>
+              <div class="mini-code">
+                <button class="mini-copy" data-copy-target="smokeCode" type="button">Copy</button>
+                <pre id="smokeCode"><code>export AI_API_BRIDGE_API_KEY=YOUR_API_KEY
+python3 tools/smoke_test.py \
+  --model deepseek-v4.1-flash \
+  --mode both</code></pre>
+              </div>
+              <p class="step-note">
+                Clone the repository first, or copy the single script from GitHub.
+              </p>
+            </article>
+            <article class="step">
+              <span class="step-number">03</span>
+              <h3>Wire it into your app</h3>
+              <p>
+                Change the OpenAI client's <code>base_url</code> and key, then pick a model ID
+                from the catalog. Python and Node examples are in the repository.
+              </p>
+              <a
+                class="text-link"
+                href="https://github.com/Wrin9/ai-apibridge-devkit#readme"
+                target="_blank"
+                rel="noopener"
+                >Read the setup notes ↗</a
+              >
+            </article>
+          </div>
+        </section>
+
+        <section class="agent-band" aria-labelledby="agent-title">
+          <div>
+            <p class="kicker">Agent setup guides</p>
+            <h2 id="agent-title">Codex. Claude Code.<br />OpenCode.</h2>
+          </div>
+          <div class="agent-copy">
+            <p>
+              Configure supported coding agents with the same gateway key and base URL. The
+              official docs include copy-ready client snippets, while the public catalog shows
+              which endpoint formats each model exposes.
+            </p>
+            <div class="protocol-chips" aria-label="Listed endpoint formats">
+              <span>OpenAI Chat</span>
+              <span>OpenAI Responses</span>
+              <span>Anthropic Messages</span>
+              <span>Gemini generateContent</span>
+            </div>
+            <div class="agent-actions">
+              <a
+                class="button button-primary"
+                href="https://ai-apibridge.org/docs?page=agent-setup&utm_source=devkit&utm_medium=github_pages&utm_campaign=agent_setup"
+                target="_blank"
+                rel="noopener"
+                >Open agent setup guide ↗</a
+              >
+              <a
+                class="button button-ghost"
+                href="https://ai-apibridge.org/docs?utm_source=devkit&utm_medium=github_pages&utm_campaign=docs"
+                target="_blank"
+                rel="noopener"
+                >Browse docs</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <section class="section notes" aria-labelledby="notes-title">
+          <div class="section-heading compact">
+            <p class="kicker">Before production traffic</p>
+            <h2 id="notes-title">A few things worth verifying yourself.</h2>
+          </div>
+          <div class="note-grid">
+            <article class="note-card">
+              <h3>Independent service</h3>
+              <p>
+                AI API Bridge is a third-party gateway. Model and vendor names are trademarks of
+                their respective owners and do not imply partnership or endorsement.
+              </p>
+            </article>
+            <article class="note-card">
+              <h3>Rates can be route-specific</h3>
+              <p>
+                Group multipliers, cache behavior, media inputs, and context length can change
+                the final charge. The official market and your usage logs are the reference.
+              </p>
+            </article>
+            <article class="note-card">
+              <h3>Test your real request shape</h3>
+              <p>
+                The included script checks ordinary and streaming chat completions. Validate
+                tools, JSON mode, long context, and retry behavior against your own workload.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="footer-brand">
+          <img src="./logo.png" alt="" width="34" height="34" />
+          <div>
+            <strong>AI API Bridge Developer Kit</strong>
+            <span>Public catalog snapshot and developer utilities.</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a
+            href="https://ai-apibridge.org/?utm_source=devkit&utm_medium=github_pages&utm_campaign=footer"
+            target="_blank"
+            rel="noopener"
+            >Official site</a
+          >
+          <a
+            href="https://ai-apibridge.org/docs?utm_source=devkit&utm_medium=github_pages&utm_campaign=footer_docs"
+            target="_blank"
+            rel="noopener"
+            >Docs</a
+          >
+          <a
+            href="https://ai-apibridge.org/privacy-policy?utm_source=devkit&utm_medium=github_pages&utm_campaign=footer"
+            target="_blank"
+            rel="noopener"
+            >Privacy</a
+          >
+          <a href="./prices.json">Price JSON</a>
+          <a href="https://github.com/Wrin9/ai-apibridge-devkit" target="_blank" rel="noopener"
+            >GitHub</a
+          >
+        </div>
+        <p class="footer-copy">
+          Catalog data is fetched from AI API Bridge's public pricing endpoint. Last refreshed
+          <span id="footerStamp">2026-12-28</span>. Always confirm current terms on the official
+          site.
+        </p>
+      </footer>
+    </div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

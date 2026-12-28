@@ -1,0 +1,1267 @@
+{
+  "brand": "AI API Bridge",
+  "title": "AI API Bridge public pricing snapshot",
+  "source_url": "https://ai-apibridge.org/api/pricing",
+  "fetched_at": "2026-12-28T13:24:14Z",
+  "rate_note": "Base input/output coefficients in USD per 1M tokens before group multiplier, cache, image/audio, and context-length adjustments.",
+  "stats": {
+    "models": 42,
+    "vendors": 9,
+    "route_groups": 14,
+    "endpoint_formats": 6
+  },
+  "endpoint_formats": [
+    "anthropic",
+    "gemini",
+    "openai",
+    "openai-alpha-search",
+    "openai-response",
+    "openai-response-compact"
+  ],
+  "route_groups": [
+    "Claude 官保/VIP",
+    "Claude 特价组",
+    "Claude 高稳定",
+    "Gemini-企业组",
+    "Gemini-小康组",
+    "Gemini-特价组",
+    "gpt-官保vip",
+    "gpt-官池直连",
+    "gpt-特价池",
+    "国模-企业分组",
+    "国模-高稳定",
+    "国模小康组",
+    "国模特价组（不保证稳定）",
+    "破限专区"
+  ],
+  "models": [
+    {
+      "name": "deepseek-v4.1-flash",
+      "description": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "vendor_id": 2,
+      "tags": [],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"off_peak\", p * 0.15 + cr * 0.003 + c * 0.6)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=deepseek-v4.1-flash&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "off_peak",
+      "base_input_per_million": 0.15,
+      "base_output_per_million": 0.6
+    },
+    {
+      "name": "deepseek-v4.1-flash-1214",
+      "description": "deepseek-v4.1-flash-1214",
+      "vendor": "DeepSeek",
+      "vendor_id": 2,
+      "tags": [],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"off_peak\", p * 0.15 + cr * 0.003 + c * 0.6)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=deepseek-v4.1-flash-1214&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "off_peak",
+      "base_input_per_million": 0.15,
+      "base_output_per_million": 0.6
+    },
+    {
+      "name": "deepseek-v4.1-flash-1214-uncensored",
+      "description": "DeepSeek V4.1 Flash 1214 Uncensored",
+      "vendor": "DeepSeek",
+      "vendor_id": 2,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Open Weights",
+        "1M"
+      ],
+      "groups": [
+        "破限专区"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "anthropic",
+        "openai-response-compact",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"off_peak\", p * 0.15 + cr * 0.003 + c * 0.6)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=deepseek-v4.1-flash-1214-uncensored&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "off_peak",
+      "base_input_per_million": 0.15,
+      "base_output_per_million": 0.6
+    },
+    {
+      "name": "deepseek-v4-pro",
+      "description": "DeepSeek V4 Pro snapshot with million-token context and support for thinking and non-thinking modes",
+      "vendor": "DeepSeek",
+      "vendor_id": 2,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Open Weights",
+        "1M"
+      ],
+      "groups": [
+        "国模-高稳定",
+        "国模-企业分组",
+        "国模特价组（不保证稳定）",
+        "国模小康组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"off_peak\", p * 0.66 + cr * 0.022 + c * 1.98)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=deepseek-v4-pro&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "off_peak",
+      "base_input_per_million": 0.66,
+      "base_output_per_million": 1.98
+    },
+    {
+      "name": "gpt-6.3-astra",
+      "description": "",
+      "vendor": "OpenAI",
+      "vendor_id": 1,
+      "tags": [],
+      "groups": [
+        "gpt-官池直连",
+        "gpt-特价池",
+        "gpt-官保vip"
+      ],
+      "endpoints": [
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "len <= 272000 ? tier(\"0_272k\", p * 8 + cr * 0.4 + cc * 10 + cc12h * 20 + ai * 8 + c * 40) : tier(\"272k_plus\", p * 16 + cr * 0.8 + cc * 20 + cc12h * 40 + ai * 8 + c * 60)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gpt-6.3-astra&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "0_272k",
+      "base_input_per_million": 8.0,
+      "base_output_per_million": 40.0
+    },
+    {
+      "name": "claude-opus-5-5",
+      "description": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "vendor_id": 8,
+      "tags": [],
+      "groups": [
+        "Claude 高稳定",
+        "Claude 特价组",
+        "Claude 官保/VIP"
+      ],
+      "endpoints": [
+        "anthropic",
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 4 + cr * 0.2 + cc * 5 + cc1h * 8 + c * 20)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=claude-opus-5-5&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 4.0,
+      "base_output_per_million": 20.0
+    },
+    {
+      "name": "claude-fable-5-2",
+      "description": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "vendor_id": 8,
+      "tags": [],
+      "groups": [
+        "Claude 官保/VIP",
+        "Claude 高稳定",
+        "Claude 特价组"
+      ],
+      "endpoints": [
+        "anthropic",
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 8 + cr * 0.2 + cc * 10 + cc1h * 16 + c * 40)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=claude-fable-5-2&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 8.0,
+      "base_output_per_million": 40.0
+    },
+    {
+      "name": "claude-sonnet-5-6",
+      "description": "Claude Sonnet 5.6",
+      "vendor": "Anthropic",
+      "vendor_id": 8,
+      "tags": [],
+      "groups": [
+        "Claude 高稳定",
+        "Claude 特价组",
+        "Claude 官保/VIP"
+      ],
+      "endpoints": [
+        "anthropic",
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 2 + cr * 0.1 + cc * 2.5 + cc1h * 4 + c * 10)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=claude-sonnet-5-6&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 2.0,
+      "base_output_per_million": 10.0
+    },
+    {
+      "name": "qwen3.8-flash",
+      "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
+      "vendor": "Alibaba",
+      "vendor_id": 6,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 0.113 + cr * 0.014 + cc * 0.177 + c * 0.382)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=qwen3.8-flash&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 0.113,
+      "base_output_per_million": 0.382
+    },
+    {
+      "name": "gpt-6-astra",
+      "description": "",
+      "vendor": "OpenAI",
+      "vendor_id": 1,
+      "tags": [],
+      "groups": [
+        "gpt-官池直连",
+        "gpt-特价池",
+        "gpt-官保vip"
+      ],
+      "endpoints": [
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "len <= 272000 ? tier(\"0_272k\", p * 10 + cr * 1 + cc * 12.5 + cc12h * 25 + c * 50) : tier(\"272k_plus\", p * 20 + cr * 2 + cc * 25 + cc12h * 50 + c * 75)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gpt-6-astra&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "0_272k",
+      "base_input_per_million": 10.0,
+      "base_output_per_million": 50.0
+    },
+    {
+      "name": "gpt-6-luna",
+      "description": "",
+      "vendor": "OpenAI",
+      "vendor_id": 1,
+      "tags": [],
+      "groups": [
+        "gpt-特价池",
+        "gpt-官保vip",
+        "gpt-官池直连"
+      ],
+      "endpoints": [
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "len <= 272000 ? tier(\"0_272k\", p * 0.1 + cr * 0.01 + cc * 0.125 + cc12h * 0.25 + c * 0.5) : tier(\"272k_plus\", p * 0.2 + cr * 0.02 + cc * 0.25 + cc12h * 0.5 + c * 0.75)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gpt-6-luna&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "0_272k",
+      "base_input_per_million": 0.1,
+      "base_output_per_million": 0.5
+    },
+    {
+      "name": "deepseek-v4.1-flash-uncensored",
+      "description": "DeepSeek V4.1 Flash Uncensored",
+      "vendor": "DeepSeek",
+      "vendor_id": 2,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Open Weights",
+        "1M"
+      ],
+      "groups": [
+        "破限专区"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"off_peak\", p * 0.15 + cr * 0.003 + c * 0.6)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=deepseek-v4.1-flash-uncensored&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "off_peak",
+      "base_input_per_million": 0.15,
+      "base_output_per_million": 0.6
+    },
+    {
+      "name": "claude-sonnet-5-5",
+      "description": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "vendor_id": 8,
+      "tags": [],
+      "groups": [
+        "Claude 高稳定",
+        "Claude 特价组",
+        "Claude 官保/VIP"
+      ],
+      "endpoints": [
+        "anthropic",
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 2 + cr * 0.1 + cc * 2.5 + cc1h * 4 + c * 10)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=claude-sonnet-5-5&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 2.0,
+      "base_output_per_million": 10.0
+    },
+    {
+      "name": "gemini-4-neon",
+      "description": "",
+      "vendor": "Google",
+      "vendor_id": 4,
+      "tags": [],
+      "groups": [
+        "Gemini-特价组",
+        "Gemini-小康组",
+        "Gemini-企业组"
+      ],
+      "endpoints": [
+        "gemini",
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 3 + cr * 0.15 + ai * 3 + c * 15)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gemini-4-neon&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 3.0,
+      "base_output_per_million": 15.0
+    },
+    {
+      "name": "claude-opus-5-6",
+      "description": "满血claude-opus-5-6",
+      "vendor": "Anthropic",
+      "vendor_id": 8,
+      "tags": [],
+      "groups": [
+        "Claude 特价组",
+        "Claude 官保/VIP",
+        "Claude 高稳定"
+      ],
+      "endpoints": [
+        "anthropic",
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 4 + cr * 0.2 + cc * 5 + cc1h * 8 + c * 20)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=claude-opus-5-6&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 4.0,
+      "base_output_per_million": 20.0
+    },
+    {
+      "name": "gemini-4-carbon",
+      "description": "",
+      "vendor": "Google",
+      "vendor_id": 4,
+      "tags": [],
+      "groups": [
+        "Gemini-企业组",
+        "Gemini-特价组",
+        "Gemini-小康组"
+      ],
+      "endpoints": [
+        "gemini",
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 4 + cr * 0.2 + ai * 4 + c * 20)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gemini-4-carbon&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 4.0,
+      "base_output_per_million": 20.0
+    },
+    {
+      "name": "kimi-k3.1-pro-uncensored",
+      "description": "Kimi K3.1 Pro Uncensored",
+      "vendor": "Moonshot",
+      "vendor_id": 5,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Open Weights",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "破限专区"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 2 + cr * 0.2 + cc * 2 + cc1h * 4 + c * 10)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=kimi-k3.1-pro-uncensored&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 2.0,
+      "base_output_per_million": 10.0
+    },
+    {
+      "name": "glm-5.3-flash",
+      "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
+      "vendor": "Zhipu",
+      "vendor_id": 3,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Open Weights",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模-企业分组",
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 0.15 + cr * 0.03 + cc * 0 + c * 0.5)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=glm-5.3-flash&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 0.15,
+      "base_output_per_million": 0.5
+    },
+    {
+      "name": "qwen4-max-uncensored",
+      "description": "Qwen4 Max Uncensored",
+      "vendor": "Alibaba",
+      "vendor_id": 6,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "破限专区"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 1.413 + cr * 0.071 + cc * 1.767 + c * 4.24)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=qwen4-max-uncensored&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 1.413,
+      "base_output_per_million": 4.24
+    },
+    {
+      "name": "glm-5.4",
+      "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+      "vendor": "Zhipu",
+      "vendor_id": 3,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Open Weights",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模-企业分组",
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 1.4 + cr * 0.26 + cc * 0 + c * 4.4)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=glm-5.4&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 1.4,
+      "base_output_per_million": 4.4
+    },
+    {
+      "name": "hy4-flash",
+      "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
+      "vendor": "tencent",
+      "vendor_id": 11,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Open Weights",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 0.07 + cr * 0.003 + c * 0.281)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=hy4-flash&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 0.07,
+      "base_output_per_million": 0.281
+    },
+    {
+      "name": "gpt-6.2-sol",
+      "description": "",
+      "vendor": "OpenAI",
+      "vendor_id": 1,
+      "tags": [],
+      "groups": [
+        "gpt-官池直连",
+        "gpt-特价池",
+        "gpt-官保vip"
+      ],
+      "endpoints": [
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "len <= 272000 ? tier(\"0_272k\", p * 2 + cr * 0.1 + cc * 2.5 + cc12h * 5 + c * 10) : tier(\"272k_plus\", p * 4 + cr * 0.2 + cc * 5 + cc12h * 10 + c * 15)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gpt-6.2-sol&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "0_272k",
+      "base_input_per_million": 2.0,
+      "base_output_per_million": 10.0
+    },
+    {
+      "name": "hy4",
+      "description": "A next-generation multimodal productivity model with significantly enhanced Agent and complex task execution capabilities.",
+      "vendor": "tencent",
+      "vendor_id": 11,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Open Weights",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 0.834 + cr * 0.042 + c * 2.501)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=hy4&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 0.834,
+      "base_output_per_million": 2.501
+    },
+    {
+      "name": "hy4.1-flash",
+      "description": "Tencent Hy4.1 Flash multimodal model for reasoning, coding, and agent tasks",
+      "vendor": "tencent",
+      "vendor_id": 11,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Open Weights",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 0.07 + cr * 0.003 + c * 0.281)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=hy4.1-flash&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 0.07,
+      "base_output_per_million": 0.281
+    },
+    {
+      "name": "kimi-k3.1-pro",
+      "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+      "vendor": "Moonshot",
+      "vendor_id": 5,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Open Weights",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 2 + cr * 0.2 + cc * 2 + cc1h * 4 + c * 10)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=kimi-k3.1-pro&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 2.0,
+      "base_output_per_million": 10.0
+    },
+    {
+      "name": "kimi-k3.2-flash",
+      "description": "Kimi K3.2 Flash multimodal model for fast coding and agent workflows",
+      "vendor": "Moonshot",
+      "vendor_id": 5,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 0.3 + cr * 0.006 + cc * 0.3 + c * 1.2)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=kimi-k3.2-flash&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 0.3,
+      "base_output_per_million": 1.2
+    },
+    {
+      "name": "gpt-6.1-terra",
+      "description": "",
+      "vendor": "OpenAI",
+      "vendor_id": 1,
+      "tags": [],
+      "groups": [
+        "gpt-官保vip",
+        "gpt-官池直连",
+        "gpt-特价池"
+      ],
+      "endpoints": [
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "len <= 272000 ? tier(\"0_272k\", p * 1 + cr * 0.05 + cc * 1.25 + cc12h * 2.5 + c * 5) : tier(\"272k_plus\", p * 2 + cr * 0.1 + cc * 2.5 + cc12h * 5 + c * 7.5)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gpt-6.1-terra&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "0_272k",
+      "base_input_per_million": 1.0,
+      "base_output_per_million": 5.0
+    },
+    {
+      "name": "gemini-4-helium",
+      "description": "",
+      "vendor": "Google",
+      "vendor_id": 4,
+      "tags": [],
+      "groups": [
+        "Gemini-特价组",
+        "Gemini-小康组",
+        "Gemini-企业组"
+      ],
+      "endpoints": [
+        "gemini",
+        "openai"
+      ],
+      "billing_mode": null,
+      "billing_expr": null,
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gemini-4-helium&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": null,
+      "base_input_per_million": null,
+      "base_output_per_million": null
+    },
+    {
+      "name": "gemini-4-hydrogen",
+      "description": "",
+      "vendor": "Google",
+      "vendor_id": 4,
+      "tags": [],
+      "groups": [
+        "Gemini-特价组",
+        "Gemini-小康组",
+        "Gemini-企业组"
+      ],
+      "endpoints": [
+        "gemini",
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 1.5 + cr * 0.075 + ai * 1.5 + c * 7.5)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gemini-4-hydrogen&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 1.5,
+      "base_output_per_million": 7.5
+    },
+    {
+      "name": "glm-5.3",
+      "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+      "vendor": "Zhipu",
+      "vendor_id": 3,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Open Weights",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 1.4 + cr * 0.26 + cc * 0 + c * 4.4)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=glm-5.3&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 1.4,
+      "base_output_per_million": 4.4
+    },
+    {
+      "name": "qwen3.8-max",
+      "description": "2.4-trillion-parameter MoE flagship for coding, professional work, multimodal understanding, and long-horizon agentic workflows",
+      "vendor": "Alibaba",
+      "vendor_id": 6,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 2 + cr * 0.25 + cc * 2.5 + c * 6)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=qwen3.8-max&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 2.0,
+      "base_output_per_million": 6.0
+    },
+    {
+      "name": "deepseek-v4-pro-uncensored",
+      "description": "DeepSeek V4 Pro Uncensored",
+      "vendor": "DeepSeek",
+      "vendor_id": 2,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Open Weights",
+        "1M"
+      ],
+      "groups": [
+        "破限专区"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"off_peak\", p * 0.66 + cr * 0.022 + c * 1.98)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=deepseek-v4-pro-uncensored&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "off_peak",
+      "base_input_per_million": 0.66,
+      "base_output_per_million": 1.98
+    },
+    {
+      "name": "qwen3.8-27b-uncensored",
+      "description": "Qwen3.8 27B Uncensored",
+      "vendor": "Alibaba",
+      "vendor_id": 6,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Open Weights",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "破限专区"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 0.5 + cr * 0.1 + c * 3.5)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=qwen3.8-27b-uncensored&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 0.5,
+      "base_output_per_million": 3.5
+    },
+    {
+      "name": "glm-5.3-flash-uncensored",
+      "description": "GLM-5.3 Flash Uncensored",
+      "vendor": "Zhipu",
+      "vendor_id": 3,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Open Weights",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "破限专区"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 0.15 + cr * 0.03 + cc * 0 + c * 0.5)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=glm-5.3-flash-uncensored&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 0.15,
+      "base_output_per_million": 0.5
+    },
+    {
+      "name": "minimax-m4",
+      "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "vendor": "MiniMax",
+      "vendor_id": 7,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 0.8 + cr * 0.05 + c * 3.1)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=minimax-m4&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 0.8,
+      "base_output_per_million": 3.1
+    },
+    {
+      "name": "gpt-6.1-sol",
+      "description": "",
+      "vendor": "OpenAI",
+      "vendor_id": 1,
+      "tags": [],
+      "groups": [
+        "gpt-官池直连",
+        "gpt-特价池",
+        "gpt-官保vip"
+      ],
+      "endpoints": [
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "len <= 272000 ? tier(\"0_272k\", p * 2 + cr * 0.1 + cc * 2.5 + cc12h * 5 + c * 10) : tier(\"272k_plus\", p * 4 + cr * 0.2 + cc * 5 + cc12h * 10 + c * 15)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gpt-6.1-sol&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "0_272k",
+      "base_input_per_million": 2.0,
+      "base_output_per_million": 10.0
+    },
+    {
+      "name": "gpt-6.2-astra",
+      "description": "",
+      "vendor": "OpenAI",
+      "vendor_id": 1,
+      "tags": [],
+      "groups": [
+        "gpt-特价池",
+        "gpt-官保vip",
+        "gpt-官池直连"
+      ],
+      "endpoints": [
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "len <= 272000 ? tier(\"0_272k\", p * 8 + cr * 0.4 + cc * 10 + cc12h * 20 + c * 40) : tier(\"272k_plus\", p * 16 + cr * 0.8 + cc * 20 + cc12h * 40 + c * 60)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gpt-6.2-astra&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "0_272k",
+      "base_input_per_million": 8.0,
+      "base_output_per_million": 40.0
+    },
+    {
+      "name": "gemini-3.7-flash",
+      "description": "",
+      "vendor": "Google",
+      "vendor_id": 4,
+      "tags": [],
+      "groups": [
+        "Gemini-企业组",
+        "Gemini-特价组",
+        "Gemini-小康组"
+      ],
+      "endpoints": [
+        "gemini",
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 1.5 + cr * 0.15 + ai * 1.5 + c * 7.5)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gemini-3.7-flash&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 1.5,
+      "base_output_per_million": 7.5
+    },
+    {
+      "name": "deepseek-v4.1-flash-1017",
+      "description": "DeepSeek V4.1 Flash 1017",
+      "vendor": "DeepSeek",
+      "vendor_id": 2,
+      "tags": [],
+      "groups": [
+        "国模-企业分组",
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"off_peak\", p * 0.15 + cr * 0.003 + c * 0.6)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=deepseek-v4.1-flash-1017&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "off_peak",
+      "base_input_per_million": 0.15,
+      "base_output_per_million": 0.6
+    },
+    {
+      "name": "qwen4-max-preview",
+      "description": "Preview of the flagship Qwen4 Max multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
+      "vendor": "Alibaba",
+      "vendor_id": 6,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 1.413 + cr * 0.071 + cc * 1.767 + c * 4.24)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=qwen4-max-preview&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 1.413,
+      "base_output_per_million": 4.24
+    },
+    {
+      "name": "qwen4-max",
+      "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
+      "vendor": "Alibaba",
+      "vendor_id": 6,
+      "tags": [
+        "Reasoning",
+        "Tools",
+        "Files",
+        "Vision",
+        "1M"
+      ],
+      "groups": [
+        "国模特价组（不保证稳定）",
+        "国模小康组",
+        "国模-高稳定",
+        "国模-企业分组"
+      ],
+      "endpoints": [
+        "openai",
+        "openai-response",
+        "openai-response-compact",
+        "anthropic",
+        "gemini",
+        "openai-alpha-search"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "tier(\"standard\", p * 1.413 + cr * 0.071 + cc * 1.767 + c * 4.24)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=qwen4-max&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "standard",
+      "base_input_per_million": 1.413,
+      "base_output_per_million": 4.24
+    },
+    {
+      "name": "gpt-6-sol",
+      "description": "",
+      "vendor": "OpenAI",
+      "vendor_id": 1,
+      "tags": [],
+      "groups": [
+        "gpt-官保vip",
+        "gpt-官池直连",
+        "gpt-特价池"
+      ],
+      "endpoints": [
+        "openai"
+      ],
+      "billing_mode": "tiered_expr",
+      "billing_expr": "len <= 272000 ? tier(\"0_272k\", p * 2 + cr * 0.2 + cc * 2.5 + cc12h * 5 + c * 10) : tier(\"272k_plus\", p * 4 + cr * 0.4 + cc * 5 + cc12h * 10 + c * 15)",
+      "model_price": 0,
+      "quota_type": 0,
+      "market_url": "https://ai-apibridge.org/pricing?search=gpt-6-sol&utm_source=devkit&utm_medium=github&utm_campaign=price_explorer",
+      "rate_tier": "0_272k",
+      "base_input_per_million": 2.0,
+      "base_output_per_million": 10.0
+    }
+  ]
+}
