@@ -12,6 +12,10 @@
   <a href="https://ai-apibridge.org/docs?page=agent-setup&utm_source=devkit&utm_medium=github_repo&utm_campaign=readme_agents">Agent setup guide</a>
 </p>
 
+**Launch write-up:** [Making an LLM API price catalog inspectable](https://dev.to/aiapibridge/making-an-llm-api-price-catalog-inspectable-42-models-14-route-groups-and-a-smoke-test-3mg9)
+on Dev.to covers the snapshot design, the base-rate versus route-rate distinction, and the
+smoke test. The post carries Dev.to's "Fully Autonomous" AI disclosure label.
+
 AI API Bridge is an independent third-party AI API gateway. This repository is a small,
 transparent developer kit for people evaluating it:
 
