@@ -13,7 +13,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from typing import Any
+from typing import Any, Iterable
 
 DEFAULT_BASE_URL = "https://api.ai-apibridge.org/v1"
 DEFAULT_MODEL = "deepseek-v4.1-flash"
@@ -70,7 +70,9 @@ def send_request(
                 "x-request-id"
             )
             if payload["stream"]:
-                return request_id, response
+                # Read the response while the context manager is still open. Returning
+                # the file object here would hand a closed stream to consume_stream().
+                return request_id, list(response)
             return request_id, json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         error_body = exc.read().decode("utf-8", errors="replace")[:1200]
@@ -100,7 +102,7 @@ def summarize_chat(body: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def consume_stream(response: Any) -> dict[str, Any]:
+def consume_stream(response: Iterable[bytes]) -> dict[str, Any]:
     chunks = []
     finish_reason = None
     saw_done = False
